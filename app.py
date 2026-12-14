@@ -54,7 +54,7 @@ def create_vector_embedding():
         st.session_state.vectors = FAISS.from_documents(st.session_state.final_doc,st.session_state.embeddings)
 
 st.write("RAG Document Q&A with GROQ_AI")
-st.write("""Attention all you need and Large Language Model will get inserted if u press ---> Document Embedding.
+st.write("""Attention is all you need and Large Language Model will get inserted if u press ---> Document Embedding.
  Ask the Questions based on that.""")
 if st.button("Document Embedding"):
     create_vector_embedding()
